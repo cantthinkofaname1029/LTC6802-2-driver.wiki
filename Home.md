@@ -1,0 +1,1 @@
+[LTC6802-2 datasheet](http://cds.linear.com/docs/en/datasheet/68022fa.pdf)
